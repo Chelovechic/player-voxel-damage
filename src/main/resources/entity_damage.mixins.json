@@ -1,0 +1,20 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.entitydamage.entitydamage.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "plugin": "com.entitydamage.entitydamage.mixin.EntityDamageMixinPlugin",
+  "mixins": [
+    "vanilla.MobMixin",
+    "vanilla.PlayerMixin",
+    "vanilla.ProjectileUtilMixin",
+    "tacz.EntityUtilMixin",
+    "pointblank.HitScanMixin"
+  ],
+  "client": [
+    "client.GameRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
